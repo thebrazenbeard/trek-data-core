@@ -14,6 +14,8 @@ from unittest.mock import patch
 from tools import query_accepted_held_packets as held
 
 
+import utils.transport
+import utils.session
 class AcceptedHeldPacketsQueryTests(unittest.TestCase):
     @classmethod
     def setUpClass(cls):
